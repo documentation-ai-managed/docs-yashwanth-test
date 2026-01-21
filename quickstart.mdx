@@ -1,0 +1,129 @@
+---
+title: Quickstart Guide
+description: Get up and running with yashwanth-test by setting up your account and creating your first documentation space in minutes.
+---
+
+## Prerequisites
+
+Before starting, ensure you have:
+
+- A valid email address for account verification
+- A modern web browser like Chrome, Firefox, or Safari
+- Internet access
+
+<Callout kind="info">
+yashwanth-test is a web-based platform. No downloads required.
+</Callout>
+
+## Sign Up and Log In
+
+Follow these steps to create your account and access the dashboard.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Open your browser and navigate to `https://dashboard.example.com`.
+  </Step>
+  <Step title="Create Account" icon="user-plus">
+    Click **Sign Up** and enter your email, password, and display name.
+    
+    Verify your email by clicking the link sent to your inbox.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard, enter your credentials, and click **Log In**.
+    
+    You now see the main interface with your empty workspace.
+  </Step>
+</Steps>
+
+## Create a New Documentation Project
+
+Set up your first documentation space.
+
+<Steps>
+  <Step title="New Project" icon="plus">
+    Click the **New Project** button in the top-right corner.
+  </Step>
+  <Step title="Configure Project" icon="settings">
+    Enter a project name like `My First Docs`, select a template (e.g., "Blank"), and choose your brand color `#3B82F6`.
+    
+    Click **Create**.
+  </Step>
+  <Step title="Explore Workspace" icon="folder">
+    Your project appears in the sidebar. Click it to open.
+  </Step>
+</Steps>
+
+## Add and Edit Your First Page
+
+Populate your documentation.
+
+<Tabs>
+  <Tab title="Add Page" icon="file-plus">
+    <Steps>
+      <Step title="New Page">
+        In your project sidebar, click **+ New Page**.
+      </Step>
+      <Step title="Name Page">
+        Title it `Introduction` and save.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Edit Content" icon="edit-3">
+    The editor opens. Add frontmatter and content:
+    
+````mdx
+````yaml
+---
+title: Introduction
+description: Welcome to my docs.
+---
+````
+
+## Hello World
+
+This is my first page.
+````
+````
+
+    Preview changes live and click **Publish**.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+Use YAML frontmatter for page metadata. Always escape special characters like `{` and `}` with backticks in prose.
+</Callout>
+
+## Basic Navigation
+
+The interface includes these key areas:
+
+<Columns cols={2}>
+  <Card title="Sidebar" icon="sidebar">
+    Manage projects, pages, and settings.
+  </Card>
+  <Card title="Editor Toolbar" icon="tool">
+    Format text, insert components, and preview.
+  </Card>
+  <Card title="Preview Pane" icon="eye">
+    See live rendering without publishing.
+  </Card>
+  <Card title="Publish Menu" icon="upload">
+    Deploy changes or export to GitHub.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your docs with API keys.
+  </Card>
+  <Card title="Advanced Editing" icon="code" href="/configuration">
+    Customize components and themes.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    See latest features.
+  </Card>
+</Columns>
+
+Congratulations! You have a live documentation space. Explore [the introduction](/introduction) for deeper concepts.

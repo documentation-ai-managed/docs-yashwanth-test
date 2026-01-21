@@ -1,0 +1,149 @@
+---
+title: Managing Documentation
+description: Explore best practices for creating, updating, and organizing documentation within yashwanth-test projects.
+---
+
+## Overview
+
+Manage your yashwanth-test documentation effectively to keep projects organized and accessible. Follow these practices for writing content, tracking changes, linking pages, and sharing exports. This guide covers key workflows to streamline your documentation process.
+
+<Columns cols={3}>
+  <Card title="Writing Content" icon="edit-3" href="#writing-and-formatting-content">
+    Create and format MDX pages with best practices.
+  </Card>
+  <Card title="Version History" icon="git-branch" href="#version-history-and-changes">
+    Track updates and maintain changelog entries.
+  </Card>
+  <Card title="Search and Linking" icon="search" href="#search-and-linking-pages">
+    Optimize discoverability across your docs.
+  </Card>
+</Columns>
+
+## Writing and Formatting Content
+
+Start every page with YAML frontmatter for metadata. Use Markdown syntax for structure and MDX components for interactivity.
+
+<Steps>
+  <Step title="Create Frontmatter" icon="file-text">
+    Add title and description without blank lines.
+
+````yaml
+---
+title: My Page
+description: Page summary here.
+---
+````
+  </Step>
+  <Step title="Add Headings" icon="heading">
+    Begin with `##` (H2) headings. Maintain hierarchy: H2, H3, H4.
+  </Step>
+  <Step title="Insert Components" icon="layout">
+    Use PascalCase components like `<Callout>` with double-quoted attributes.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Always escape special characters like `{variable}` or `<100ms` in prose with backticks to prevent parsing errors.
+</Callout>
+
+<CodeGroup tabs="JavaScript,Python">
+````javascript
+// Example API call
+const response = await fetch(`https://api.example.com/docs`, {
+  headers: { Authorization: `Bearer ${YOUR_TOKEN}` }
+});
+````
+````python
+import requests
+
+response = requests.get(
+    "https://api.example.com/docs",
+    headers={"Authorization": f"Bearer {YOUR_TOKEN}"}
+)
+````
+</CodeGroup>
+
+## Version History and Changes
+
+Track updates using structured changelog entries. Maintain a `changelog.mdx` file with `<Update>` components for each release.
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Enhanced search with fuzzy matching
+- MDX component auto-complete
+
+## Improvements
+
+- Faster page rendering
+- Better mobile support
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["breaking", "feature"]}>
+## Breaking Changes
+
+- Updated frontmatter schema
+
+## New Features
+
+- Tabs and Steps components
+- Export to PDF
+</Update>
+
+Review changes before publishing to ensure consistency.
+
+## Search and Linking Pages
+
+Improve navigation with internal links and search optimization.
+
+<Tabs>
+  <Tab title="Internal Links" icon="link">
+    Use relative paths: `[Link](/guide#section)`.
+    
+    | Type       | Example Syntax                  |
+    |------------|---------------------------------|
+    | Anchor     | `[Section](#overview)`          |
+    | Page       | `[Guide](/guide)`               |
+    | External   | `[Site](https://docs.example.com)` |
+  </Tab>
+  <Tab title="Search Optimization" icon="search">
+    Add descriptive titles and use keywords in frontmatter `description`.
+    
+    <Image
+      src="https://via.placeholder.com/800x400?text=Search+Results"
+      alt="Search results showing relevant docs"
+      width="800"
+      height="400"
+    />
+  </Tab>
+</Tabs>
+
+## Exporting and Sharing Documentation
+
+Export your docs for offline use or sharing.
+
+<Expandable title="Export Options" default-open="true">
+  Choose formats like PDF, HTML, or Markdown bundles from the dashboard at `https://dashboard.example.com/export`.
+</Expandable>
+
+<Steps>
+  <Step title="Generate Export" icon="download">
+    Select pages and format.
+  </Step>
+  <Step title="Share Link" icon="share-2">
+    Create public shareable links.
+  </Step>
+  <Step title="Embed" icon="code">
+    Use iframe embeds: `<Iframe src="https://docs.example.com/embed/project" />`.
+  </Step>
+</Steps>
+
+```mermaid
+graph TD
+    A[Write Content] --> B[Review Changes]
+    B --> C[Publish]
+    C --> D[Export/Share]
+    D --> E[Users Access]
+```
+
+Follow these practices to maintain high-quality, searchable documentation in your yashwanth-test projects.

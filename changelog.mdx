@@ -1,0 +1,127 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and bug fixes in yashwanth-test.
+---
+
+## Recent Updates
+
+Stay informed about the latest releases in yashwanth-test. You can find detailed release notes, migration guides, and code examples for each version below. We release updates regularly to enhance performance, add features, and resolve issues.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Added real-time dashboard notifications for project updates, allowing you to monitor changes instantly.
+- Introduced webhook support for custom integrations with `https://your-webhook-url.com/webhook`.
+
+## Improvements
+
+- Optimized API response times by `>30%` for endpoints under `https://api.example.com/v1/projects`.
+
+## Bug Fixes
+
+- Fixed authentication token refresh issues in long-running sessions.
+- Resolved dashboard rendering errors when handling large datasets.
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+// New webhook configuration example
+const webhookConfig = {
+  url: 'https://your-webhook-url.com/webhook',
+  events: ['project.updated', 'user.invited']
+};
+```
+```python
+# New webhook configuration example
+webhook_config = {
+    "url": "https://your-webhook-url.com/webhook",
+    "events": ["project.updated", "user.invited"]
+}
+```
+</CodeGroup>
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Launched multi-team collaboration with role-based access control.
+- Added export functionality for reports in CSV and PDF formats.
+
+## Improvements
+
+- Enhanced search capabilities across projects and documents with fuzzy matching.
+
+## Breaking Changes
+
+- Updated API version to `v1`. Migrate by updating your base URL to `https://api.example.com/v1`.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core documentation management system with version history and search.
+- Integrated authentication using API keys via `https://auth.example.com`.
+
+## Initial Setup
+
+- Basic dashboard at `https://dashboard.example.com`.
+- Project creation and editing workflows.
+
+</Update>
+
+## Quick Navigation
+
+<Columns cols={3}>
+
+<Card title="Introduction" icon="book-open" href="/introduction">
+
+Get started with yashwanth-test fundamentals.
+
+</Card>
+
+<Card title="Quickstart" icon="rocket" href="/quickstart">
+
+Set up your first project in minutes.
+
+</Card>
+
+<Card title="Authentication" icon="lock" href="/authentication">
+
+Secure your API access.
+
+</Card>
+
+</Columns>
+
+## Known Issues
+
+<Callout kind="alert">
+
+- Occasional delays in webhook delivery during peak hours. Monitor via dashboard logs.
+- Search indexing lags for very large (`>10,000` documents) projects. Use pagination as a workaround.
+
+</Callout>
+
+## Upcoming Changes
+
+<Expandable title="Roadmap Preview" default-open="false">
+
+You can expect these enhancements soon:
+
+- AI-powered document summarization.
+- Advanced analytics with custom metrics.
+- Mobile app support for on-the-go management.
+
+Follow our [GitHub repository](https://github.com/example/yashwanth-test) for progress updates.
+
+</Expandable>
+
+| Version | Release Date | Key Changes |
+|---------|--------------|-------------|
+| v1.2.0 | 2024-10-15 | Notifications, webhooks |
+| v1.1.0 | 2024-09-20 | Teams, exports |
+| v1.0.0 | 2024-08-10 | Core launch |
